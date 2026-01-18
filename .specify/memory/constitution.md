@@ -1,55 +1,55 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: Template → 1.0.0
+- Modified principles: Populated from "Hackathon II" input.
+- Added sections: Project Vision, Continuous Quality Assurance.
+- Removed sections: N/A (Template filled).
+- Templates requiring updates:
+  - .specify/templates/spec-template.md (⚠ pending - needs Non-Goals section)
+-->
+# Hackathon II – Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Single Source of Truth
+The *specification is the single source of truth*; no implementation may proceed without a complete, clear, measurable spec.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. AI-First Development
+AI collaboration (Claude Code or chosen AI tool) is mandatory for generating code; **manual code writing is forbidden**.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. SMART Quality
+Quality is evaluated by SMART success criteria (Specific, Measurable, Achievable, Relevant, Time-bound). Success requires demonstrable achievement of metrics and validation evidence.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Specification Standards
+All specs must have clear Intent, Constraints, and Success Criteria; separate WHAT from HOW; contain testable acceptance criteria; and define non-goals to prevent scope creep.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Constraint & Traceability
+No implementation without spec. All artifacts (Plan, Task, Test) must reference originating spec. Evidence of validation must link to GitHub or demo videos.
 
-### [PRINCIPLE_6_NAME]
+### VI. Evaluation & Enforcement
+Submissions must include GitHub URL, Demo Video (≤90s), Deployed Links, Spec Folder, and README. Constitution violations require ADRs.
 
+## Project Vision
 
-[PRINCIPLE__DESCRIPTION]
+Deliver a progressively complex Todo application that:
+- Starts as a CLI Python app (Phase I)
+- Becomes a full-stack authenticated web app (Phase II)
+- Evolves into an AI-powered chatbot managing Todo tasks (Phases III–V)
+- Is deployed locally (Minikube) and on cloud (DigitalOcean Kubernetes) in later phases
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Continuous Quality Assurance
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Use checklists (e.g., `/sp.checklist`) to validate:
+- Spec completeness (intent, constraints, success criteria, non-goals)
+- Plan conformance to spec
+- Tasks traceability
+- Implementation matches acceptance criteria.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution effective upon acceptance. Immutable except via formal amendment in project specs.
+- AI agent decisions that contradict the constitution must be justified in an ADR (Architectural Decision Record).
+- Specifications must pass a completeness gate before `/sp.plan` may be executed.
+- All reusable intelligence should be documented in history.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-18 | **Last Amended**: 2026-01-18

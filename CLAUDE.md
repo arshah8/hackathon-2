@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.13+ (as per Hackathon Phase I reqs) + None (Standard Library only - `argparse`, `json`, `datetime`) (001-cli-todo-app)
+- Local JSON file (001-cli-todo-app)
+
+## Recent Changes
+- 001-cli-todo-app: Added Python 3.13+ (as per Hackathon Phase I reqs) + None (Standard Library only - `argparse`, `json`, `datetime`)
